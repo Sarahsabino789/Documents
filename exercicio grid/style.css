@@ -1,0 +1,89 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    max-width: 100vw;
+    padding: 10px;
+}
+
+div.dashboard {
+    height: 100vh;
+    display: grid;
+    grid-template-columns: repeat(7, 1fr);
+    grid-template-rows: repeat(6, 1fr );
+    gap: 10px;
+}
+
+aside {
+    max-width: 100%;
+    background-color: blue;
+    padding: 2rem;
+    font-size: 2rem;
+    grid-row: 1/-1; 
+    text-align: center;
+}
+
+header {
+     max-width: 100%;
+    background-color: pink;
+    padding: 1rem;
+    font-size: 1.5rem;
+    grid-column: 2 / -1;
+    text-align: center;
+}
+
+section {
+     max-width: 100%;
+    background-color: plum;
+    padding: 2rem;
+    font-size: 2rem;
+    grid-column:2 / -1 ;
+    grid-row: 2/-3;
+    text-align: center;
+}
+
+div.card-temp {
+     max-width: 100%;
+    background-color: paleturquoise;
+    padding: 2rem;
+    font-size: 2rem;
+
+    grid-column: 2/4;
+     text-align: center;
+}
+
+div.card-disk {
+     max-width: 100%;
+    background-color: yellow;
+    padding: 2rem;
+    font-size: 2rem;
+
+     grid-column: 4/6;
+      text-align: center;
+}
+
+div.card-fan {
+     max-width: 100%;
+    background-color: red;
+    padding: 2rem;
+    font-size: 2rem;
+
+     grid-column: 6 / -1;
+      text-align: center;
+}
+
+footer {
+     max-width: 100%;
+    background-color: black;
+    padding: 2rem;
+    color: white;
+    font-size: 2rem;
+    
+    grid-column:
+    2 / -1 ;
+     text-align: center;
+}
+
